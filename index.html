@@ -1,11 +1,5 @@
 <!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#07152c">
-<title>💎 MARUSAYVPN ❄️</title>
-<style>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#07152c"><title>💎 MARUSAYVPN BOT ❄️</title><style>
 :root{--bg:#061326;--panel:rgba(13,34,62,.88);--line:rgba(155,211,255,.2);--ice:#9ce8ff;--blue:#55baff;--text:#eff9ff;--muted:#a9c5d9;--gold:#ffe5a0;--violet:#d6a5ff}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(ellipse at 50% -10%,#174b78 0%,transparent 48%),radial-gradient(circle at 10% 70%,#102d50 0,transparent 35%),linear-gradient(145deg,#030a17,#081a32 55%,#071226);overflow-x:hidden}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.34;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 80px 120px,#b8e9ff,transparent),radial-gradient(2px 2px at 160px 70px,#fff,transparent);background-size:190px 160px}
@@ -26,120 +20,88 @@ input{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--lin
 /* Встроенный сайт-бот */
 .bot-shell{overflow:hidden;padding:0!important}.bot-head{display:flex;align-items:center;gap:12px;padding:16px 18px;background:#ffffff08;border-bottom:1px solid var(--line)}.bot-avatar{width:42px;height:42px;border-radius:14px;background:#1a4568;display:grid;place-items:center;font-size:22px}.bot-head strong{display:block}.bot-head small{color:var(--muted)}.bot-chat{height:min(440px,52vh);min-height:300px;overflow:auto;padding:17px;display:flex;flex-direction:column;gap:12px}.bot-msg{max-width:94%;padding:12px 14px;border-radius:16px;background:#102b47;border:1px solid var(--line);white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5}.bot-msg.bot{align-self:flex-start;border-top-left-radius:5px}.bot-msg.user{align-self:flex-end;background:#19466a;border-color:#39749b;border-top-right-radius:5px}.bot-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:0 16px 15px}.bot-actions button{width:100%;min-height:44px;background:#ffffff0b;border:1px solid #8bdcff44;color:var(--text);border-radius:13px;padding:10px;font:inherit;font-weight:750;cursor:pointer}.bot-actions button:hover{border-color:var(--ice);background:#1b4565}.bot-actions button:disabled{opacity:.45;cursor:not-allowed;transform:none}.bot-actions .wide{grid-column:1/-1}.bot-activate{width:calc(100% - 32px);margin:0 16px 15px}.bot-compose{display:flex;gap:8px;padding:12px 15px;border-top:1px solid var(--line);background:#06172b}.bot-compose input{margin:0;min-width:0;flex:1}.bot-compose button{border-radius:12px;border:1px solid #8bdcff55;background:#17436a;color:white;padding:0 17px;font-size:18px}.bot-note{padding:0 15px 12px;text-align:center;color:#8daec6;font-size:11px}
 @media(max-width:480px){.wrap{padding:15px 13px 105px}.hero{padding:24px 18px}.nav{padding:8px 7px;min-width:0;flex:1}.nav span{font-size:18px}.bottom{gap:0}.brand{letter-spacing:1px}.bot-chat{height:48vh;min-height:270px}.bot-actions{gap:7px;padding-inline:12px}.bot-actions button{font-size:13px}}
-</style>
-</head>
-<body>
-<div class="snow" aria-hidden="true" id="snow"></div>
-<main class="wrap">
-<header><div class="brand">💎❄️MARUSAYVPN❄️💎</div><p class="tag">Твой уютный уголок свободного и стабильного подключения ✨</p></header>
-<section id="home" class="active">
-<div class="hero"><div class="pill">🎄 НОВОГОДНЕЕ НАСТРОЕНИЕ · 2026</div><h1>Пусть интернет будет быстрым! ❄️</h1><p>Добро пожаловать в MARUSAYVPN — выбери подходящую подписку и подключись в пару нажатий.</p><button class="primary" onclick="showPage('plans')">🎁 Выбрать тариф</button></div>
-<div class="features"><button class="feature" style="text-align:left;color:inherit;cursor:pointer" onclick="showPage('gifts')"><b>🎁 Мешок с подарками</b><span>Открой подарки и специальные предложения MARUSAYVPN.</span></button><div class="feature"><b>❄️ Просто</b><span>Выбери подписку и добавь её в приложение.</span></div><div class="feature"><b>📱 Удобно</b><span>Поддержка Happ, INCY и Karing.</span></div><div class="feature"><b>🎄 По-новогоднему</b><span>Зимняя атмосфера даже в настройках.</span></div></div>
-</section>
-<section id="plans">
-<h2 class="section-title">🎁 Выбор тарифа</h2><p class="sub">Выбери подписку — затем скопируй ссылку или открой приложение.</p>
-<div class="grid">
-<article class="tariff"><span class="status">✦ Бесплатно</span><h3>Бесплатная основа</h3><p>Основная бесплатная подписка MARUSAYVPN.</p><button class="primary" onclick="choose('https://pozor.bond/sub/l30oqbjfc0h4','Бесплатная основа')">Выбрать тариф</button></article>
-<article class="tariff"><span class="status">✦ Коллаборация</span><h3>Колаба с RVPN</h3><p>Совместная подписка MARUSAYVPN × RVPN.</p><button class="primary" onclick="choose('https://raw.githubusercontent.com/r03643951-dev/Marusay-X-RVPN/refs/heads/main/MaryusayxRvpn','Колаба с RVPN')">Выбрать тариф</button></article>
-<article class="tariff"><span class="status">✦ Для LTE</span><h3>Бесплатная подписка только LTE</h3><p>Вариант подписки для использования через LTE.</p><button class="primary" onclick="choose('https://raw.githubusercontent.com/4harbediayartem-cmd/MARUSAYVPN-LTE/refs/heads/main/%D0%BC%D0%B0%D1%80%D1%83%D1%81%D1%8F%20%D0%B2%D0%BF%D0%BD%20%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4','Бесплатная подписка только LTE')">Выбрать тариф</button></article>
-<article class="tariff disabled"><span class="status">◷ Скоро</span><h3>Стандарт</h3><p>Этот тариф пока находится в разработке.</p><button class="secondary" disabled>В разработке</button></article>
-<article class="tariff ultra"><span class="status">✦ ЭКСКЛЮЗИВ · ПО ПРОМОКОДУ</span><h3>⚡ УЛЬТРА</h3><p>Закрытый тариф. Доступен только после ввода специального промокода.</p><div class="code-note">Промокод: SSR2027FFGTA6</div><button class="primary" onclick="openPromo()">Активировать промокод</button></article>
-</div>
-</section>
-<section id="gifts">
-<div class="panel"><div class="pill">🎁 ПОДАРКИ И СЮРПРИЗЫ</div><h2 class="section-title" style="margin-top:14px">Мешок с подарками</h2><p>Здесь собраны специальные предложения MARUSAYVPN.</p><div class="grid">
-<article class="tariff"><span class="status">✦ Бесплатный подарок</span><h3>🎁 Бесплатная основа</h3><p>Обновлённая бесплатная подписка.</p><button class="primary" onclick="choose('https://pozor.bond/sub/l30oqbjfc0h4','Бесплатная основа')">Получить подарок</button></article>
-<article class="tariff ultra"><span class="status">✦ По промокоду</span><h3>⚡ УЛЬТРА</h3><p>Эксклюзивная подписка после активации промокода.</p><button class="primary" onclick="openPromo()">Активировать промокод</button></article>
-</div></div>
-</section>
 
-<!-- Бот открывается внутри сайта через нижнюю кнопку «Бот» -->
-<section id="bot">
+.bot-shell{overflow:hidden;padding:0!important}.bot-head{display:flex;align-items:center;gap:12px;padding:16px 18px;background:#ffffff08;border-bottom:1px solid var(--line)}.bot-avatar{width:42px;height:42px;border-radius:14px;background:#1a4568;display:grid;place-items:center;font-size:22px}.bot-head strong{display:block}.bot-head small{color:var(--muted)}.bot-chat{height:min(440px,52vh);min-height:300px;overflow:auto;padding:17px;display:flex;flex-direction:column;gap:12px}.bot-msg{max-width:94%;padding:12px 14px;border-radius:16px;background:#102b47;border:1px solid var(--line);white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5}.bot-msg.bot{align-self:flex-start;border-top-left-radius:5px}.bot-msg.user{align-self:flex-end;background:#19466a;border-color:#39749b;border-top-right-radius:5px}.bot-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:0 16px 15px}.bot-actions button{width:100%;min-height:44px;background:#ffffff0b;border:1px solid #8bdcff44;color:var(--text);border-radius:13px;padding:10px;font:inherit;font-weight:750;cursor:pointer}.bot-actions button:disabled{opacity:.45;cursor:not-allowed}.bot-actions .wide{grid-column:1/-1}.bot-activate{width:calc(100% - 32px);margin:0 16px 15px}.bot-compose{display:flex;gap:8px;padding:12px 15px;border-top:1px solid var(--line);background:#06172b}.bot-compose input{margin:0;min-width:0;flex:1}.bot-compose button{border-radius:12px;border:1px solid #8bdcff55;background:#17436a;color:white;padding:0 17px;font-size:18px}.bot-note{padding:0 15px 12px;text-align:center;color:#8daec6;font-size:11px}
+@media(max-width:480px){.wrap{padding:15px 13px 20px}.bot-chat{height:60vh;min-height:270px}.bot-actions{gap:7px;padding-inline:12px}.bot-actions button{font-size:13px}}
+</style></head>
+<body><div class="snow" aria-hidden="true" id="snow"></div>
+<main class="wrap"><header><div class="brand">💎❄️MARUSAYVPN❄️💎</div><p class="tag">Официальный сайт-бот MARUSAYVPN</p></header>
+<section id="bot" class="active" style="display:block;margin-top:0">
 <div class="panel bot-shell">
  <div class="bot-head"><div class="bot-avatar">💎</div><div><strong>MARUSAYVPN BOT</strong><small>Сайт-бот · меню поддержки</small></div></div>
  <div class="bot-chat" id="botChat" aria-live="polite">
   <div class="bot-msg bot">Привет! Мы учимся делать Telegram-бота, а пока наша новая идея — сайт-бот. ❄️\n\nНажми «🚀 Активировать бота», чтобы открыть меню.</div>
  </div>
  <button class="primary bot-activate" id="botActivate" onclick="botStart()">🚀 Активировать бота</button>
- <div class="bot-note">Команды /start, /menu и /help можно вводить в поле ниже.</div>
+ <div class="bot-note">Тариф: «Новейшая основа» · Happ и INCY · Команды /start, /menu и /help.</div>
  <form class="bot-compose" id="botForm"><input id="botCommand" autocomplete="off" placeholder="Напиши /menu или выбери команду" aria-label="Команда боту"><button type="submit" aria-label="Отправить">➤</button></form>
 </div>
 </section>
-
-<section id="channel"><div class="panel"><div class="pill">📢 TELEGRAM</div><h2 class="section-title" style="margin-top:14px">Наш Telegram-канал</h2><p>Новости, обновления подписок и важные объявления MARUSAYVPN.</p><a class="primary" href="https://t.me/marusayvpn" target="_blank" rel="noopener">Открыть Telegram ↗</a></div></section>
-<section id="about"><div class="panel"><div class="pill">💎 О ПРОЕКТЕ</div><h2 class="section-title" style="margin-top:14px">О MARUSAYVPN</h2><p>MARUSAYVPN — проект с удобными вариантами подписок и понятным подключением через популярные VPN-клиенты.</p><p class="tiny">Используй только доверенные подписки и проверяй источник ссылки перед импортом.</p></div></section>
 </main>
-<nav class="bottom" aria-label="Главное меню">
-<button class="nav active" data-page="home" onclick="showPage('home')"><span>🏠</span>Главная</button><button class="nav" data-page="plans" onclick="showPage('plans')"><span>🎁</span>Тарифы</button><button class="nav" data-page="gifts" onclick="showPage('gifts')"><span>🎁</span>Подарки</button><button class="nav" data-page="bot" onclick="showPage('bot')"><span>🤖</span>Бот</button><button class="nav" data-page="channel" onclick="showPage('channel')"><span>📢</span>ТГК</button><button class="nav" data-page="about" onclick="showPage('about')"><span>💎</span>О VPN</button>
-</nav>
-<div class="modal-back" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-<div class="modal"><button class="close" onclick="closeModal()" aria-label="Закрыть">×</button><div class="pill">❄️ ПОДКЛЮЧЕНИЕ</div><h3 id="modalTitle" style="margin-top:14px">Выбран тариф</h3><p id="modalDescription">Выбери способ добавления подписки. При открытии клиента может потребоваться подтвердить импорт.</p><div class="actions"><button class="primary" onclick="copySub()">📋 Скопировать ссылку</button><button class="import" onclick="openClient('happ')">Открыть в Happ ↗</button><button class="import" onclick="openClient('incy')">Добавить в INCY ↗</button><button class="import" onclick="openClient('karing')">Как добавить в Karing</button></div><p class="tiny">Если приложение не открылось, скопируй ссылку и добавь её вручную в клиенте. Karing: «+» → «Импорт ссылки конфигурации».</p></div></div>
-<div class="modal-back" id="promoModal" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
-<div class="modal"><button class="close" onclick="closePromo()" aria-label="Закрыть">×</button><div class="pill">⚡ ДОСТУП УЛЬТРА</div><h3 id="promoTitle" style="margin-top:14px">Введи промокод</h3><p>Укажи промокод, чтобы открыть подписку УЛЬТРА.</p><input id="promoInput" type="text" autocomplete="off" placeholder="Промокод"><p id="promoError" class="tiny" role="status"></p><div class="actions"><button class="primary" onclick="activatePromo()">Активировать</button></div></div></div>
-<div class="toast" id="toast">Ссылка скопирована!</div>
 <script>
-const pages=['home','plans','gifts','bot','channel','about'];
-const ultraUrl='https://pozor.bond/sub/9jbdqalc2ut9';
-const promoCode='SSR2027FFGTA6';
-let selectedUrl='',selectedName='',toastTimer;
-function showPage(id){pages.forEach(p=>document.getElementById(p).classList.toggle('active',p===id));document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'})}
-function choose(url,name){selectedUrl=url;selectedName=name;document.getElementById('modalTitle').textContent=name;document.getElementById('modalDescription').textContent='Выбери способ добавления подписки. При открытии клиента может потребоваться подтвердить импорт.';document.getElementById('modal').classList.add('show')}
-function closeModal(){document.getElementById('modal').classList.remove('show')}
-function openPromo(){document.getElementById('promoInput').value='';document.getElementById('promoError').textContent='';document.getElementById('promoModal').classList.add('show');setTimeout(()=>document.getElementById('promoInput').focus(),50)}
-function closePromo(){document.getElementById('promoModal').classList.remove('show')}
-function activatePromo(){const entered=document.getElementById('promoInput').value.trim();if(entered!==promoCode){document.getElementById('promoError').textContent='❌ Промокод неверный. Проверь написание и попробуй ещё раз.';return}closePromo();choose(ultraUrl,'⚡ УЛЬТРА');document.getElementById('modalDescription').textContent='Промокод принят! Подписка УЛЬТРА готова к добавлению.'}
-async function copySub(){try{await navigator.clipboard.writeText(selectedUrl);toast('Ссылка скопирована!')}catch(e){const t=document.createElement('textarea');t.value=selectedUrl;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();toast('Ссылка скопирована!')}}
-function openClient(client){if(client==='happ'){location.href='happ://add/'+selectedUrl;return}if(client==='incy'){location.href='incy://add/'+selectedUrl;return}if(client==='karing'){copySub();toast('Ссылка скопирована — вставь её в Karing');return}}
-function toast(msg){const el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2200)}
-document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
-document.getElementById('promoModal').addEventListener('click',e=>{if(e.target.id==='promoModal')closePromo()});
-document.getElementById('promoInput').addEventListener('keydown',e=>{if(e.key==='Enter')activatePromo()});
-const snow=document.getElementById('snow');for(let i=0;i<32;i++){const f=document.createElement('i');f.textContent='❄';f.style.left=Math.random()*100+'%';f.style.fontSize=(9+Math.random()*14)+'px';f.style.animationDuration=(9+Math.random()*15)+'s';f.style.animationDelay=(-Math.random()*20)+'s';snow.appendChild(f)}
 
-/* Логика встроенного чат-бота. Ссылки открываются только по выбору пользователя. */
 const botLinks={
- 'Основа':{
-  'Happ':'happ://crypt/bzyeCQKBW6hdgT/QQv7RfF3xdbxdSAM22b6BBVd/oBEseT+3ZzgB9++4IC4AW8pIcXiL6Tg2PLiMfnuc2SqyrhnZJIwZQwzEzqu5dBPA3GBcyWR2uNF3MyT8UMKRxtEt5Twt6DsM1q1PP1rL6C9x95k/g06KQ8ohnra6bx8ZEwg=',
-  'INCY':'incy://crypt1/Y7uPDrGnuyPZCMMYo3vwZXrZrm0TlITIRndl0rdaFLfuG9AUvRKqv3qw4tyNdQlRAstmqvKbfSpKoaxnyD5gnwsNcK63ASfEYyaKtU00bHMmFu-TJ6iKCcxHgzxABsCgXlugZBT7BWw'
- },
- 'Ультра':{
-  'Happ':'happ://crypt/BEGaEa6Ey6kM/rDnR5R3ynZNbiU53LrOZEqzC9QQOS+6G+Ur6nbqPhqpohnyqCqMLYiEGK2KpATtlQPydoW0DOUO0Gnm/S9WNFCvbpXgypCe78WyDiLdtEBA6D0VM7je1uxghuMfgPZv/gtFIUlfnre0ZY+ONr0LO7lABgZlSXw=',
-  'INCY':'incy://crypt1/_yjyQsFFvghuj2s_Q_zoUD5E2rcNrd6Ve-AcV0ZzqmSBRZXo9lDpaloPTL4HN3Xv9JOx4xfUa5yeOW6jJ-4c3GSEqUpfgqETZLt97sX5TB-QCF9SzQeXdyMziH_60w'
- },
- 'Новогодняя':{
-  'Happ':'happ://crypt/T4YHGCAZPlkn/nw1PiOWD4TrsMXX36MWIsDcY60fh+7C2f45Swa6YZe2CZZEJ8EF8QGlIbq+x+gymG7peNYN2C0f8Q9DHpQrAb/7I9gKEfEPPdQmpMreztxWPelE10Fi/tJlj5VFRGP2zgieqtPy+HT3dBVU1LbYU7Kxp3puDjE='
- }
+  'Happ':'happ://crypt/OGXpbVPuTgbqyxBDzFDz4BPVQNq8KYcm+h/BHVVcSrqIHpw0NgfhFZvnA2vfXidVh8gUfSfqmPNCZVi0BZFfum3soa2agmpbWnQx4gop7fW82nVXbjyasel0lWi3MBr0tvNbiGG9MlNW+5WElbcHDsMix/+AzjRZO+XcQbj3uyQ=',
+  'INCY':'incy://crypt1/fatD6ZEOofvtUDWv4yN_CqQ23VM6kkjDqNi688UKtFoC16r97U2__T62iJ2i-_Tl89MxBzALG1O8cy9vn1rbbxkj-qNmCuKxJg0RTXY'
 };
 let botActive=false;
-function botAdd(text,who='bot'){const d=document.createElement('div');d.className='bot-msg '+who;d.textContent=text;const c=document.getElementById('botChat');c.appendChild(d);c.scrollTop=c.scrollHeight}
-function botButtons(items){const wrap=document.createElement('div');wrap.className='bot-actions';items.forEach(it=>{const b=document.createElement('button');b.textContent=it.label;b.disabled=!!it.disabled;if(it.wide)b.classList.add('wide');b.onclick=it.run;wrap.appendChild(b)});const c=document.getElementById('botChat');c.appendChild(wrap);c.scrollTop=c.scrollHeight}
-function botMenu(){botAdd('Главное меню MARUSAYVPN:');botButtons([
-{label:'🔌 Подключить',run:botTariffs},{label:'💎 Тарифы',run:botTariffs},
-{label:'📢 Канал',run:()=>{botAdd('Открываю Telegram-канал.');window.open('https://t.me/marusayvpn','_blank','noopener')}},
-{label:'📊 Статистика подписок',run:botStats}
-])}
-function botTariffs(){botAdd('Выбери тариф:');botButtons([
-{label:'Основа',run:()=>botClients('Основа')},{label:'Ультра',run:()=>botClients('Ультра')},
-{label:'Новогодняя',run:()=>botClients('Новогодняя')},
-{label:'🔧 Микс — тариф на починке',disabled:true,wide:true},
-{label:'⬅️ Главное меню',run:botMenu,wide:true}
-])}
-function botClients(t){botAdd('Тариф: '+t+'\nВыберите клиент:');const a=botLinks[t];botButtons([
-{label:'Happ',run:()=>botOpenLink(t,'Happ')},
-{label:a.INCY?'INCY':'INCY — нет ссылки',disabled:!a.INCY,run:()=>botOpenLink(t,'INCY')},
-{label:'⬅️ К тарифам',run:botTariffs,wide:true}
-])}
-function botOpenLink(t,c){const url=botLinks[t][c];botAdd('Выбран '+c+' для тарифа «'+t+'». Нажми кнопку ниже, чтобы открыть ссылку импорта.');botButtons([
-{label:'Открыть в '+c,run:()=>{window.location.href=url},wide:true},
-{label:'⬅️ К тарифам',run:botTariffs,wide:true}
-])}
-function botStats(){botAdd('📊 Статистика подписок\n\nОснова — 41 устройство\nУльтра — 1900 устройств\nНовогодняя — 38 устройств\nМикс — на починке\n\nВсего по трём указанным тарифам: 1979 устройств.\n\nЗначения заданы вручную и не обновляются автоматически.')}
-function botHelp(){botAdd('Помощь и команды:\n/start — активация бота\n/menu — главное меню\n/help — помощь и список команд\n\nАдминистратор: @Maruuuuuusay67vpn');botButtons([
-{label:'Написать администратору',run:()=>window.open('https://t.me/Maruuuuuusay67vpn','_blank','noopener'),wide:true},
-{label:'⬅️ Главное меню',run:botMenu,wide:true}
-])}
-function botStart(){botActive=true;const a=document.getElementById('botActivate');if(a)a.remove();botAdd('Бот активирован! Добро пожаловать в MARUSAYVPN. ❄️');botMenu()}
-document.getElementById('botForm').addEventListener('submit',e=>{e.preventDefault();const inp=document.getElementById('botCommand');const v=inp.value.trim();if(!v)return;inp.value='';botAdd(v,'user');if(v==='/start')botStart();else if(v==='/menu'){if(!botActive)botStart();else botMenu()}else if(v==='/help'){if(!botActive){botActive=true;const a=document.getElementById('botActivate');if(a)a.remove()}botHelp()}else botAdd('Неизвестная команда. Введи /help, чтобы посмотреть доступные команды.')});
-</script>
-</body>
-</html>
+function botAdd(text,who='bot'){
+  const d=document.createElement('div');d.className='bot-msg '+who;d.textContent=text;
+  const c=document.getElementById('botChat');c.appendChild(d);c.scrollTop=c.scrollHeight;
+}
+function botButtons(items){
+  const wrap=document.createElement('div');wrap.className='bot-actions';
+  items.forEach(it=>{const b=document.createElement('button');b.textContent=it.label;
+    if(it.wide)b.classList.add('wide');b.onclick=it.run;wrap.appendChild(b)});
+  const c=document.getElementById('botChat');c.appendChild(wrap);c.scrollTop=c.scrollHeight;
+}
+function botMenu(){
+  botAdd('Главное меню MARUSAYVPN:');
+  botButtons([
+    {label:'🔌 Подключить · Новейшая основа',run:botClients,wide:true},
+    {label:'📢 Канал',run:()=>window.open('https://t.me/marusayvpn','_blank','noopener')},
+    {label:'ℹ️ Важная информация',run:botInfo},
+    {label:'❔ Помощь',run:botHelp}
+  ]);
+}
+function botClients(){
+  botAdd('Тариф: «Новейшая основа»\nВыберите приложение:');
+  botButtons([
+    {label:'Happ',run:()=>botOpenLink('Happ')},
+    {label:'INCY',run:()=>botOpenLink('INCY')},
+    {label:'⬅️ Главное меню',run:botMenu,wide:true}
+  ]);
+}
+function botOpenLink(client){
+  const url=botLinks[client];
+  botAdd('Выбран '+client+' для тарифа «Новейшая основа». Нажмите кнопку ниже, чтобы открыть ссылку импорта.');
+  botButtons([
+    {label:'Открыть в '+client,run:()=>{window.location.href=url},wide:true},
+    {label:'⬅️ К выбору приложения',run:botClients,wide:true}
+  ]);
+}
+function botInfo(){
+  botAdd('ℹ️ Важная информация\n\nПри глушении Wi‑Fi обходы могут помочь восстановить доступ к сети. Учитывайте ограничение: до 25 ГБ в день.');
+  botButtons([{label:'⬅️ Главное меню',run:botMenu,wide:true}]);
+}
+function botHelp(){
+  botAdd('Помощь и команды:\n/start — активация бота\n/menu — главное меню\n/help — помощь и список команд\n\nАдминистратор: @Maruuuuuusay67vpn');
+  botButtons([
+    {label:'Написать администратору',run:()=>window.open('https://t.me/Maruuuuuusay67vpn','_blank','noopener'),wide:true},
+    {label:'⬅️ Главное меню',run:botMenu,wide:true}
+  ]);
+}
+function botStart(){
+  if(botActive){botMenu();return}
+  botActive=true;const a=document.getElementById('botActivate');if(a)a.remove();
+  botAdd('Бот активирован! Добро пожаловать в MARUSAYVPN. ❄️');botMenu();
+}
+document.getElementById('botForm').addEventListener('submit',e=>{
+  e.preventDefault();const inp=document.getElementById('botCommand');const v=inp.value.trim();if(!v)return;inp.value='';botAdd(v,'user');
+  if(v==='/start')botStart();
+  else if(v==='/menu'){if(!botActive)botStart();else botMenu()}
+  else if(v==='/help'){if(!botActive){botActive=true;const a=document.getElementById('botActivate');if(a)a.remove()}botHelp()}
+  else botAdd('Неизвестная команда. Введи /help, чтобы посмотреть доступные команды.');
+});
+
+</script></body></html>
